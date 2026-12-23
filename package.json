@@ -3,6 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "description": "React Hooks Three.js TS",
+  "packageManager": "pnpm@10.25.0",
+  "scripts": {
+    "start": "node scripts/start.js",
+    "build": "node scripts/build.js",
+    "test": "node scripts/test.js"
+  },
   "dependencies": {
     "@ant-design/icons": "^5.1.3",
     "antd": "^5.4.2",
@@ -56,7 +62,6 @@
     "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.5.0",
     "mini-css-extract-plugin": "^2.4.5",
-    "plugin-syntax-flow@^7.14.5": "link:babel/plugin-syntax-flow@^7.14.5",
     "postcss": "^8.4.4",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-loader": "^6.2.1",
@@ -74,11 +79,6 @@
     "webpack-dev-server": "^4.6.0",
     "webpack-manifest-plugin": "^4.0.2",
     "workbox-webpack-plugin": "^6.4.1"
-  },
-  "scripts": {
-    "start": "node scripts/start.js",
-    "build": "node scripts/build.js",
-    "test": "node scripts/test.js"
   },
   "eslintConfig": {
     "extends": [
